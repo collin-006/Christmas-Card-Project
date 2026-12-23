@@ -1,0 +1,180 @@
+{
+  "version": 5,
+  "assets": [
+    {
+      "file": "bg-landing-01.webp",
+      "w": 1672,
+      "h": 941,
+      "bytes": 240990,
+      "alpha": false
+    },
+    {
+      "file": "bg-landing-02.webp",
+      "w": 1672,
+      "h": 941,
+      "bytes": 220146,
+      "alpha": false
+    },
+    {
+      "file": "bg-landing-03.webp",
+      "w": 1672,
+      "h": 941,
+      "bytes": 161868,
+      "alpha": false
+    },
+    {
+      "file": "bg-alt-grand-01.webp",
+      "w": 1672,
+      "h": 941,
+      "bytes": 186360,
+      "alpha": false
+    },
+    {
+      "file": "bg-alt-grand-02.webp",
+      "w": 1672,
+      "h": 941,
+      "bytes": 173990,
+      "alpha": false
+    },
+    {
+      "file": "bg-alt-macro-01.webp",
+      "w": 1672,
+      "h": 941,
+      "bytes": 206662,
+      "alpha": false
+    },
+    {
+      "file": "bg-alt-macro-02.webp",
+      "w": 1672,
+      "h": 941,
+      "bytes": 266152,
+      "alpha": false
+    },
+    {
+      "file": "bg-alt-fantasy-01.webp",
+      "w": 1672,
+      "h": 941,
+      "bytes": 160254,
+      "alpha": false
+    },
+    {
+      "file": "bg-alt-fantasy-02.webp",
+      "w": 1672,
+      "h": 941,
+      "bytes": 214048,
+      "alpha": false
+    },
+    {
+      "file": "theme-cover-aurora.webp",
+      "w": 900,
+      "h": 900,
+      "bytes": 180834,
+      "alpha": false
+    },
+    {
+      "file": "theme-cover-bouquet.webp",
+      "w": 900,
+      "h": 900,
+      "bytes": 195820,
+      "alpha": false
+    },
+    {
+      "file": "theme-cover-moon.webp",
+      "w": 900,
+      "h": 900,
+      "bytes": 222022,
+      "alpha": false
+    },
+    {
+      "file": "card-cover-pine-full.webp",
+      "w": 900,
+      "h": 900,
+      "bytes": 301948,
+      "alpha": false
+    },
+    {
+      "file": "theme-cover-stag.webp",
+      "w": 900,
+      "h": 900,
+      "bytes": 247566,
+      "alpha": false
+    },
+    {
+      "file": "theme-cover-santa.webp",
+      "w": 900,
+      "h": 900,
+      "bytes": 279794,
+      "alpha": false
+    },
+    {
+      "file": "theme-cover-sakura.webp",
+      "w": 900,
+      "h": 900,
+      "bytes": 205768,
+      "alpha": false
+    },
+    {
+      "file": "theme-cover-lavender.webp",
+      "w": 900,
+      "h": 900,
+      "bytes": 257814,
+      "alpha": false
+    },
+    {
+      "file": "theme-cover-frost.webp",
+      "w": 900,
+      "h": 900,
+      "bytes": 222060,
+      "alpha": false
+    },
+    {
+      "file": "theme-cover-noel.webp",
+      "w": 900,
+      "h": 900,
+      "bytes": 252444,
+      "alpha": false
+    },
+    {
+      "file": "envelope-paper-texture.webp",
+      "w": 900,
+      "h": 900,
+      "bytes": 47582,
+      "alpha": false
+    },
+    {
+      "file": "card-inside-corner.webp",
+      "w": 512,
+      "h": 512,
+      "bytes": 86562,
+      "alpha": true
+    },
+    {
+      "file": "santa-sleigh-team.webp",
+      "w": 900,
+      "h": 300,
+      "bytes": 119224,
+      "alpha": true
+    },
+    {
+      "file": "wax-seal-snowflake.webp",
+      "w": 512,
+      "h": 512,
+      "bytes": 87726,
+      "alpha": true
+    },
+    {
+      "file": "wax-seal-star.webp",
+      "w": 512,
+      "h": 512,
+      "bytes": 86020,
+      "alpha": true
+    },
+    {
+      "file": "wax-seal-bell.webp",
+      "w": 512,
+      "h": 512,
+      "bytes": 88202,
+      "alpha": true
+    }
+  ]
+}

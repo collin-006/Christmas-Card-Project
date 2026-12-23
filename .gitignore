@@ -1,0 +1,55 @@
+# macOS
+.DS_Store
+AppleDouble
+._*
+
+# 本地工作区 / 内部资料（不公开）
+.workbuddy/
+.superpowers/
+research/
+项目需求与AI开工提示词.md
+docs/第二季大改版-AI总施工提示词.md
+docs/GitHub小白操作指南.md
+docs/GitHub调研-类似项目与技能.md
+docs/开发日志.md
+docs/superpowers/
+
+# 依赖 / 本地工具下载
+node_modules/
+vendor/
+
+# 环境变量与日志
+.env
+.env.*
+*.log
+
+# 用户照片、音乐、视频一律不进仓库
+photos/
+images/
+*.mp3
+*.wav
+*.mp4
+*.mov
+
+# 无头验收截图输出（tests/verify_opening.py）
+tests/out/
+
+# 完整字体 TTF 不入库（index.html 只内嵌 woff2 子集；缺失时由 scripts/embed_pencil_font.py 自动下载）
+assets/fonts/*.ttf
+
+# 第二季改版素材：插画师原图（大体积）不入库；只提交 scripts/optimize_assets.py 压缩后的 assets/img/opt/
+assets/img/*.png
+assets/img/*.jpg
+!assets/img/opt/
+
+# 内部施工/生图提示词（不公开）
+docs/第二季大改版-DeepSeek施工提示词.md
+docs/第二季大改版-Hy生图提示词.md
+*.miora
+
+# 本地第四季插画原稿，仅提交 webp
+assets/img/season-4/
+
+# Generated on demand for file:// studio exports
+assets/img/local-art.js
+/Christmas-Card-Studio.html
